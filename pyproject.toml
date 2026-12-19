@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "shiftlab-harm-budget"
+name = "harm-budget"
 version = "0.1.0"
 description = "A Pathwise Harm Budget for Reversible Model Promotion"
 requires-python = ">=3.11"
@@ -17,4 +17,4 @@ neural = ["torch>=2.2"]
 where = ["src"]
 
 [tool.setuptools.package-data]
-"shiftlab.sandbox" = ["ui/*.html", "README.md"]
+"harmbudget.sandbox" = ["ui/*.html", "README.md"]
